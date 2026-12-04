@@ -1,4 +1,4 @@
-<img width="1248" height="832" alt="image" src="https://github.com/user-attachments/assets/ef3c2043-e02c-4483-993e-74da717201fc" />## Exp 8: Reproducing an Image Using Prompts for Image Generation
+>## Exp 8: Reproducing an Image Using Prompts for Image Generation
 
 # Date : 30-11-2026
 # Reg. No :  212225040344
@@ -28,6 +28,7 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 ○	Use the crafted prompt to generate the image in a text-to-image model (e.g., DALL·E, Stable Diffusion, MidJourney).
 7.	Compare the Generated Image with the Original:
 ○	Assess how closely the generated image matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
+
 ## Tools/LLMs for Image Generation:
 ●	DALL·E (by OpenAI): A text-to-image generation tool capable of creating detailed images from textual prompts.
 ○	Website: DALL·E
